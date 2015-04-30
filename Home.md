@@ -65,8 +65,8 @@ You can check your capabilities at the following address: http://37.131.251.117:
 
 ```xml
 <businessProcessTemplate>
-<id>3</id>
-<name>smartIPMTemplate</name>
+ <id>3</id>
+ <name>smartIPMTemplate</name>
 </businessProcessTemplate>
 ```
 
@@ -75,17 +75,17 @@ You can check your capabilities at the following address: http://37.131.251.117:
 
 ```xml
 <businessProcess>
-<id>8</id>
-<name>smartIPMWeatherScenarioSimpleBusinessProcess</name>
-<bpt_id>3</bpt_id>
-<capabilities>
-<id>18</id>
-<description>smartIPWeatherScenarioSimpleCapabilities</description>
-<uri>
-http://www.smartipm.eu/smartIPM/api/weather-scenario-simple
-</uri>
-<cte_id>26</cte_id>
-</capabilities>
+ <id>8</id>
+ <name>smartIPMWeatherScenarioSimpleBusinessProcess</name>
+ <bpt_id>3</bpt_id>
+ <capabilities>
+  <id>18</id>
+  <description>smartIPWeatherScenarioSimpleCapabilities</description>
+  <uri>
+   http://www.smartipm.eu/smartIPM/api/weather-scenario-simple
+  </uri>
+  <cte_id>26</cte_id>
+ </capabilities>
 </businessProcess>
 ```
 
