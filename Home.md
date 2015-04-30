@@ -27,9 +27,13 @@ You can test it using the following call:
 
 ##2 setup the FISpace environment
 
-1. Login in FISPAce and visit the "Business & Capabilities" section (jigsaw tile icon) or visit:
+###2.1 Login in FISPAce 
+
+Visit the "Business & Capabilities" section (jigsaw tile icon) or visit:
 http://37.131.251.117:8080/gui/fispace/options/businessCapabilities
-2. create a new Capability Type. You need to assign a name, define request and reponse message, and define the schema. if your own message is not in [AG XML schema](https://bitbucket.org/fispace/core/src/bc191edecc58a6eac57107681772f5108c797b12/api/src/main/resources/schema/domain/ag/AGMessages.xsd?at=default) you need the FISpace guy to add it. Here's my own capability type:
+
+###2.2 create a new Capability Type. 
+You need to assign a name, define request and reponse message, and define the schema. if your own message is not in [AG XML schema](https://bitbucket.org/fispace/core/src/bc191edecc58a6eac57107681772f5108c797b12/api/src/main/resources/schema/domain/ag/AGMessages.xsd?at=default) you need the FISpace guy to add it. Here's my own capability type:
 ```xml
     <capabilityType>
       <id>26</id>
@@ -40,7 +44,9 @@ http://37.131.251.117:8080/gui/fispace/options/businessCapabilities
       <contextPath>eu.fispace.api.ag</contextPath>
      </capabilityType>`
 ```
-3. Create a capability. You should choose a description of the capabilty, the URL of the web services and select from the capability types what you have previously defined.
+###2.3 Create a capability. 
+
+You should choose a description of the capabilty, the URL of the web services and select from the capability types what you have previously defined.
 
 Here's my type: 
  ```xml
@@ -55,14 +61,17 @@ Here's my type:
  ```
 You can check your capabilities at the following address: http://37.131.251.117:8080/sdi/api/capabilities
 
-4.  Create Business Process Template
+###2.4  Create Business Process Template
 
 ```xml
-
+<businessProcessTemplate>
+<id>3</id>
+<name>smartIPMTemplate</name>
+</businessProcessTemplate>
 ```
 
 
-5.  Create Business Process
+###2.5  Create Business Process
 
 ```xml
 <businessProcess>
@@ -81,17 +90,13 @@ http://www.smartipm.eu/smartIPM/api/weather-scenario-simple
 ```
 
 
-## define a BBC Bridge
-
-http://37.131.251.156:8080/CBBridge/
-
-## define a BCM 
+##3 define a BCM 
 
 work in progress...
 
 http://37.131.251.156:8080/CBBridge/
 
-## ACSI setup 
+##4 ACSI setup 
 
 work in progress...
 http://37.131.251.156:8080/AcsiWeb/AcsiEditor.html  userID/password is fispaceUser/fispaceUser.
@@ -99,7 +104,21 @@ http://37.131.251.156:8080/AcsiWeb/AcsiEditor.html  userID/password is fispaceUs
 
 ## (finally) call the SDI
 
-http://37.131.251.117:8080/sdi/api/capabilities/smartIPMWeatherScenarioSimple/use 
+you shoul use the capability type name using only lowercase letters
+
+http://37.131.251.117:8080/sdi/api/capabilities/smartipmweatherscenariosimple/use 
+
+using the following input xml data
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WeatherScenarioSimpleRequestMessage xmlns:ns1="http://www.limetri.eu/schemas/ygg" xmlns="http://www.fispace.eu/domain/ag">
+  <ns1:businessProcessId>8</ns1:businessProcessId>
+  <latitude>43.76919</latitude>
+  <longitude>10.38272</longitude>
+</WeatherScenarioSimpleRequestMessage>
+```
+
+
 
 
 
