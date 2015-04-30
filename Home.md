@@ -13,7 +13,7 @@ We have created a web services to provide weather data using the _WeatherScenari
 The implemented API si available at the following address: http://www.smartipm.eu/smartIPM/api/weather-scenario-simple
 
 You can test it using the following call:
-`
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
    <ns3:WeatherScenarioSimpleRequestMessage xmlns:ns2="http://www.limetri.eu/schemas/ygg" xmlns:ns3="http://www.fispace.eu/domain/ag"> 
      <latitude>43.76919</latitude>
@@ -22,15 +22,16 @@ You can test it using the following call:
      <endTime>2015-02-14T12:00:00</endTime> 
      <weatherVariable>0 0 0</weatherVariable>
      <weatherVariable>0 1 8</weatherVariable>
-</ns3:WeatherScenarioSimpleRequestMessage>`
+</ns3:WeatherScenarioSimpleRequestMessage>
+```
 
 
 ##2 setup the FISpace environment
 
 1. Login in FISPAce and visit the "Business & Capabilities" section (jigsaw tile icon) or visit:
 http://37.131.251.117:8080/gui/fispace/options/businessCapabilities
-2. create a new capability Type. here's my own
-`
+2. create a new capability Type. here's my own:
+```xml
 <capabilityType>
 <id>26</id>
 <name>smartIPMWeatherScenarioSimple</name>
@@ -39,7 +40,7 @@ http://37.131.251.117:8080/gui/fispace/options/businessCapabilities
 <schemaLocation>classpath:/schema/domain/ag/AGMessages.xsd</schemaLocation>
 <contextPath>eu.fispace.api.ag</contextPath>
 </capabilityType>`
-
+```
 
 
 
