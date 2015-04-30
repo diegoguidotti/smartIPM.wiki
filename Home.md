@@ -56,7 +56,30 @@ Here's my type:
 You can check your capabilities at the following address: http://37.131.251.117:8080/sdi/api/capabilities
 
 4.  Create Business Process Template
+
+```xml
+
+```
+
+
 5.  Create Business Process
+
+```xml
+<businessProcess>
+<id>8</id>
+<name>smartIPMWeatherScenarioSimpleBusinessProcess</name>
+<bpt_id>3</bpt_id>
+<capabilities>
+<id>18</id>
+<description>smartIPWeatherScenarioSimpleCapabilities</description>
+<uri>
+http://www.smartipm.eu/smartIPM/api/weather-scenario-simple
+</uri>
+<cte_id>26</cte_id>
+</capabilities>
+</businessProcess>
+```
+
 
 ## define a BBC Bridge
 
