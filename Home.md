@@ -15,7 +15,7 @@ The implemented API si available at the following address: http://www.smartipm.e
 You can test it using the following call:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-   <ns3:WeatherScenarioSimpleRequestMessage xmlns:ns2="http://www.limetri.eu/schemas/ygg" xmlns:ns3="http://www.fispace.eu/domain/ag"> 
+<ns3:WeatherScenarioSimpleRequestMessage xmlns:ns2="http://www.limetri.eu/schemas/ygg" xmlns:ns3="http://www.fispace.eu/domain/ag"> 
      <latitude>43.76919</latitude>
      <longitude>10.38272</longitude>
      <startTime>2015-02-13T00:00:00</startTime>
@@ -25,22 +25,35 @@ You can test it using the following call:
 </ns3:WeatherScenarioSimpleRequestMessage>
 ```
 
-
 ##2 setup the FISpace environment
 
 1. Login in FISPAce and visit the "Business & Capabilities" section (jigsaw tile icon) or visit:
 http://37.131.251.117:8080/gui/fispace/options/businessCapabilities
-2. create a new capability Type. here's my own:
+2. create a new Capability Type. You need to assign a name, define request and reponse message, and define the schema. if your own message is not in [AG XML schema](https://bitbucket.org/fispace/core/src/bc191edecc58a6eac57107681772f5108c797b12/api/src/main/resources/schema/domain/ag/AGMessages.xsd?at=default) you need the FISpace guy to add it. Here's my own capability type:
 ```xml
 <capabilityType>
-<id>26</id>
-<name>smartIPMWeatherScenarioSimple</name>
-<requestMessageType>WeatherScenarioSimpleRequestMessage</requestMessageType>
-<responseMessageType>WeatherScenarioSimpleResponseMessage</responseMessageType>
-<schemaLocation>classpath:/schema/domain/ag/AGMessages.xsd</schemaLocation>
-<contextPath>eu.fispace.api.ag</contextPath>
+  <id>26</id>
+  <name>smartIPMWeatherScenarioSimple</name>
+  <requestMessageType>WeatherScenarioSimpleRequestMessage</requestMessageType>
+  <responseMessageType>WeatherScenarioSimpleResponseMessage</responseMessageType>
+  <schemaLocation>classpath:/schema/domain/ag/AGMessages.xsd</schemaLocation>
+  <contextPath>eu.fispace.api.ag</contextPath>
 </capabilityType>`
 ```
+3. Create a capability. You should choose a description of the capabilty, the URL of the web services and select from the capability types what you have previously defined.
+
+Here's my type: 
+```xml
+<capability>
+  <id>18</id>
+  <description>smartIPWeatherScenarioSimpleCapabilities</description>
+  <uri>
+    http://www.smartipm.eu/smartIPM/api/weather-scenario-simple
+   </uri>
+   <cte_id>26</cte_id>
+</capability>
+```
+You can check your capabilities at the following address: http://37.131.251.117:8080/sdi/api/capabilities
 
 
 
