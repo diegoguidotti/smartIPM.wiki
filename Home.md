@@ -58,6 +58,27 @@ You can check your capabilities at the following address: http://37.131.251.117:
 4.  Create Business Process Template
 5.  Create Business Process
 
+## define a BBC Bridge
+
+http://37.131.251.156:8080/CBBridge/
+
+## define a BCM 
+
+work in progress...
+
+http://37.131.251.156:8080/CBBridge/
+
+## ACSI setup 
+
+work in progress...
+http://37.131.251.156:8080/AcsiWeb/AcsiEditor.html  userID/password is fispaceUser/fispaceUser.
+
+
+## (finally) call the SDI
+
+http://37.131.251.117:8080/sdi/api/capabilities/smartIPMWeatherScenarioSimple/use 
+
+
 
 
 
