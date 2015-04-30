@@ -30,7 +30,7 @@ You can test it using the following call:
 1. Login in FISPAce and visit the "Business & Capabilities" section (jigsaw tile icon) or visit:
 http://37.131.251.117:8080/gui/fispace/options/businessCapabilities
 2. create a new Capability Type. You need to assign a name, define request and reponse message, and define the schema. if your own message is not in [AG XML schema](https://bitbucket.org/fispace/core/src/bc191edecc58a6eac57107681772f5108c797b12/api/src/main/resources/schema/domain/ag/AGMessages.xsd?at=default) you need the FISpace guy to add it. Here's my own capability type:
-    ```xml
+```xml
     <capabilityType>
       <id>26</id>
        <name>smartIPMWeatherScenarioSimple</name>
@@ -39,7 +39,7 @@ http://37.131.251.117:8080/gui/fispace/options/businessCapabilities
       <schemaLocation>classpath:/schema/domain/ag/AGMessages.xsd</schemaLocation>
       <contextPath>eu.fispace.api.ag</contextPath>
      </capabilityType>`
-    ```
+```
 3. Create a capability. You should choose a description of the capabilty, the URL of the web services and select from the capability types what you have previously defined.
 
 Here's my type: 
@@ -54,6 +54,11 @@ Here's my type:
  </capability>
  ```
 You can check your capabilities at the following address: http://37.131.251.117:8080/sdi/api/capabilities
+
+4.  Create Business Process Template
+5.  Create Business Process
+
+
 
 
 
