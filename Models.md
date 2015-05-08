@@ -29,7 +29,7 @@ As a weather data source we can use the WeatherScenarioSimpleResponseMessage. Th
 3. send a call to a RunPestModel writing  the WeatherScenarioSimpleResponseMessage  in the RunPestModelRequestMessage
 4. Obtain the RunPestModelresponseMessage
 
-
+![a](smartIPMRunModel1.png)
 
 ``` xml
 <nsipm:WeatherData>
