@@ -25,13 +25,10 @@ We have several options to define weather data.
 
 As a weather data source we can use the WeatherScenarioSimpleResponseMessage. The client will:
 
-1. send a call to a WeatherScenarioSimple service
-
-2. take the WeatherScenarioSimpleResponseMessage
-
-3. send a call to a RunPestModel writing  the WeatherScenarioSimpleResponseMessage  in the RunPestModelRequestMessage
-
-4. Obtain the RunPestModelresponseMessage
+1. the client send a call to a WeatherScenarioSimple service sending a WeatherScenarioSimpleRequestMessage
+2. the weatherProvider reply to the client the WeatherScenarioSimpleResponseMessage
+3. the client send a call to a RunPestModel writing  the WeatherScenarioSimpleResponseMessage  in the RunPestModelRequestMessage
+4. the runModel reply to the client a runPestModelResponseMessage
 
 ![two call schema](smartIPMRunModel1.png)
 
@@ -55,8 +52,12 @@ As a weather data source we can use the WeatherScenarioSimpleResponseMessage. Th
 
 ##Home-made SDI
 
+1. The client send a send a RunPestModelRequestMessage defining in the payload the URI of the weather provider and a  WeatherScenarioSimpleResponseMessage  
+2. the runModel call a WeatherScenarioSimple service sending the WeatherScenarioSimpleResponseMessage
+3. the weatherProvider send a WeatherScenarioSimpleResponseMessage to the runModel
+3. the runModel send back to the client the RunPestModelResponseMessage
 
-![two call schema](smartIPMRunModel1.png)
+![two call schema](smartIPMRunModel2.png)
 
 ``` xml
 <nsipm:WeatherData>
