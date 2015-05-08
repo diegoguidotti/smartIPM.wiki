@@ -19,4 +19,49 @@ The basic payload should be the folllowing one:
 </nsipm:RunModelRequestMessage>
 ```
 
+As a weather data source we can use the WeatherScenarioSimpleResponseMessage:
+
+``` xml
+<nsipm:WeatherData>
+		<ns3:WeatherScenarioSimpleResponseMessage >
+				<latitude>43.35012</latitude>
+				<longitude>10.52148</longitude>
+				<startTime>2015-01-01 00:00:00</startTime>
+				<endTime>2015-01-02 00:00:00</endTime>
+				<weatherVariable>0 0 0</weatherVariable>
+				<weatherVariable>0 1 8</weatherVariable>
+				<weatherVariable>0 0 4</weatherVariable>
+				<weatherVariable>0 0 5</weatherVariable>
+				<blockSeparator>:::</blockSeparator>
+				<decimalSeparator>.</decimalSeparator>
+				<tokenSeparator>;</tokenSeparator>
+				<values>2015-01-01 00:00:00+01;4;0;-1.2;9.2:::2015-01-02 00:00:00+01;7.7;0;0.7;14.7:::</values>
+		</ns3:WeatherScenarioSimpleResponseMessage>
+	<nsipm:WeatherData>
+```
+
+``` xml
+<nsipm:WeatherData>
+		<capabilities>
+			<id>31</id>
+			<description>smartipmslovenia</description>
+			<uri>
+				http://fispace.bo-mo.si:8080/weather-scenario-provider-backend/api/weather-scenario-simple/PROVIDE_WEATHER_SCENARIO_SIMPLE
+			</uri>
+			<cte_id>26</cte_id>
+			<payload>
+					<ns3:WeatherScenarioSimpleRequestMessage xmlns:ns2="http://www.limetri.eu/schemas/ygg" xmlns:ns3="http://www.fispace.eu/domain/ag"> 
+				 		<latitude>43.76919</latitude>
+				 		<longitude>10.38272</longitude>
+				 		<startTime>2015-02-13T00:00:00</startTime>
+				 		<endTime>2015-02-14T12:00:00</endTime> 
+				 		<weatherVariable>0 0 0</weatherVariable>
+				 		<weatherVariable>0 0 4</weatherVariable>
+				 		<weatherVariable>0 0 5</weatherVariable>
+				</ns3:WeatherScenarioSimpleRequestMessage>  
+			</payload>
+		</capabilities>		
+	<nsipm:WeatherData>
+```
+
 
