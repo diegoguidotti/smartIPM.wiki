@@ -3,11 +3,11 @@ The runModel API require two type of data:
 * some weather data (temperatures)
 * a model structure (defining how the temperature need to be summed)
 
-The basic payload should be the folllowing one:
+The basic payload should be the following one:
 
 ``` xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<nsipm:RunModelRequestMessage xmlns:ns2="http://www.limetri.eu/schemas/ygg" xmlns:ns3="http://www.fispace.eu/domain/ag" xmlns:nsipm="http://www.smartIPM.eu/schema"> 
+<nsipm:RunPestModelRequestMessage xmlns:ns2="http://www.limetri.eu/schemas/ygg" xmlns:ns3="http://www.fispace.eu/domain/ag" xmlns:nsipm="http://www.smartIPM.eu/schema"> 
 	<nsipm:WeatherData>
 		...
 	<nsipm:WeatherData>
@@ -16,12 +16,17 @@ The basic payload should be the folllowing one:
 		<upperThreshold>32</upperThreshold>
 		<requiredDayDegree>100</requiredDayDegree>
 	</nsipm:PestModel>
-</nsipm:RunModelRequestMessage>
+</nsipm:RunPestModelRequestMessage>
 ```
 
-##Make two call
+We have several options to define weather data.
 
-As a weather data source we can use the WeatherScenarioSimpleResponseMessage:
+##1. Make two calls
+
+As a weather data source we can use the WeatherScenarioSimpleResponseMessage. The client will:
+* send a call to a WeatherScenarioSimple service
+* take the WeatherScenarioSimpleResponseMessage
+* send a call to a RunPestModel writing  the WeatherScenarioSimpleResponseMessage  in the RunPestModelRequestMessage
 
 ``` xml
 <nsipm:WeatherData>
@@ -30,8 +35,7 @@ As a weather data source we can use the WeatherScenarioSimpleResponseMessage:
 				<longitude>10.52148</longitude>
 				<startTime>2015-01-01 00:00:00</startTime>
 				<endTime>2015-01-02 00:00:00</endTime>
-				<weatherVariable>0 0 0</weatherVariable>
-				<weatherVariable>0 1 8</weatherVariable>
+				<weatherVariable>0 0 0</weatherVariable>				
 				<weatherVariable>0 0 4</weatherVariable>
 				<weatherVariable>0 0 5</weatherVariable>
 				<blockSeparator>:::</blockSeparator>
