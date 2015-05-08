@@ -19,6 +19,8 @@ The basic payload should be the folllowing one:
 </nsipm:RunModelRequestMessage>
 ```
 
+##Make two call
+
 As a weather data source we can use the WeatherScenarioSimpleResponseMessage:
 
 ``` xml
@@ -39,6 +41,8 @@ As a weather data source we can use the WeatherScenarioSimpleResponseMessage:
 		</ns3:WeatherScenarioSimpleResponseMessage>
 	<nsipm:WeatherData>
 ```
+
+##Home-made SDI
 
 ``` xml
 <nsipm:WeatherData>
@@ -64,4 +68,7 @@ As a weather data source we can use the WeatherScenarioSimpleResponseMessage:
 	<nsipm:WeatherData>
 ```
 
+##Use SDI
+
+...
 
