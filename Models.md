@@ -19,7 +19,9 @@ The basic payload should be the following one:
 </nsipm:RunPestModelRequestMessage>
 ```
 
-We have several options to define weather data.
+We have several options to define weather data:
+1. TwoCalls: the client ask for weather data and then communicate the weather data to the runPestModel
+2. SingleCall: The client communicate to the runPestModel the address of the weather provider getting back the results
 
 ##1. Make two calls
 
@@ -50,7 +52,7 @@ As a weather data source we can use the WeatherScenarioSimpleResponseMessage. Th
 	<nsipm:WeatherData>
 ```
 
-##Home-made SDI
+##2. SingleCall
 
 1. The client send a send a RunPestModelRequestMessage defining in the payload the URI of the weather provider and a  WeatherScenarioSimpleResponseMessage  
 2. the runModel call a WeatherScenarioSimple service sending the WeatherScenarioSimpleResponseMessage
