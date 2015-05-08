@@ -24,9 +24,12 @@ We have several options to define weather data.
 ##1. Make two calls
 
 As a weather data source we can use the WeatherScenarioSimpleResponseMessage. The client will:
-* send a call to a WeatherScenarioSimple service
-* take the WeatherScenarioSimpleResponseMessage
-* send a call to a RunPestModel writing  the WeatherScenarioSimpleResponseMessage  in the RunPestModelRequestMessage
+1. send a call to a WeatherScenarioSimple service
+2. take the WeatherScenarioSimpleResponseMessage
+3. send a call to a RunPestModel writing  the WeatherScenarioSimpleResponseMessage  in the RunPestModelRequestMessage
+4. Obtain the RunPestModelresponseMessage
+
+
 
 ``` xml
 <nsipm:WeatherData>
