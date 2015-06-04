@@ -1,5 +1,8 @@
 This paragraph shows how to call the different API developed for the smartIPM project and the relative response.
 
+The API Url is:
+http://130.206.113.57/smartIPM/api/weather-scenario-simple
+
 # Weather scenario simple
 The request should be an xml like this one
 ```xml
