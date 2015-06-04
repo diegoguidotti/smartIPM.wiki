@@ -40,7 +40,7 @@ while the response has the exact coordinate of the weather station
 <longitude>10.5426832810888</longitude>
 ```
 
-In case to send a request where there is no weather station like in this case
+The next request does not provide weather station
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <ns3:WeatherScenarioSimpleRequestMessage xmlns:ns3="http://www.fispace.eu/domain/ag" xmlns:ns2="http://www.limetri.eu/schemas/ygg">
@@ -51,7 +51,7 @@ In case to send a request where there is no weather station like in this case
    <weatherVariable>0 0 0</weatherVariable>
 </ns3:WeatherScenarioSimpleRequestMessage>
 ```
-the system provide a new XML with the following format:
+In this case, the system provide a new XML with the following format:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <ns3:WeatherScenarioSimpleResponseMessage 
