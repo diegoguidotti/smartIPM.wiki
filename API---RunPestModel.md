@@ -35,37 +35,42 @@ The request should be an xml like this one
 
 As response the system provide a new XML with the following format:
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<RunPestModelResponseMessage xmlns:ns2="http://www.limetri.eu/schemas/ygg" xmlns:ns3="http://www.fispace.eu/domain/ag" xmlns:nsipm="http://www.smartIPM.eu/schema">
-   <WeatherData>
-      <WeatherScenarioSimpleResponseMessage>
-         <latitude />
-         <longitude />
-         <startTime />
-         <endTime />
-      </WeatherScenarioSimpleResponseMessage>
-   </WeatherData>
-   <PestModel>
-      <lowerThreshold>10</lowerThreshold>
-      <upperThreshold>40</upperThreshold>
-      <requiredDayDegree>369</requiredDayDegree>
-      <values>
-         <ModelResult>
-            <ok>1</ok>
-            <day_degree>1373.7</day_degree>
-            <events>
-               <item0>
-                  <label>Completed Date</label>
-                  <value>2014-08-01 00:00:00+02</value>
-               </item0>
-            </events>
-            <results>
-               <headers>Cumulated;Percentage</headers>
-               <values>370576</values>
-            </results>
-            <message>The model has been runned successully!</message>
-         </ModelResult>
-      </values>
-   </PestModel>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<RunPestModelResponseMessage 
+    xmlns:ns2="http://www.limetri.eu/schemas/ygg" 
+    xmlns:ns3="http://www.fispace.eu/domain/ag" 
+    xmlns:nsipm="http://www.smartIPM.eu/schema">
+    <WeatherData>
+        <WeatherScenarioSimpleResponseMessage 
+            xmlns:ns2="http://www.limetri.eu/schemas/ygg" 
+            xmlns:ns3="http://www.fispace.eu/domain/ag">
+            <latitude></latitude>
+            <longitude></longitude>
+            <startTime></startTime>
+            <endTime></endTime>
+        </WeatherScenarioSimpleResponseMessage>
+    </WeatherData>
+    <PestModel>
+        <lowerThreshold>12</lowerThreshold>
+        <upperThreshold>32</upperThreshold>
+        <requiredDayDegree>100</requiredDayDegree>
+        <values>
+            <ModelResult>
+                <ok>1</ok>
+                <day_degree>0.2</day_degree>
+                <events>
+                    <item0>
+                        <label>Completed Date</label>
+                        <value/>
+                    </item0>
+                </events>
+                <results>
+                    <headers>Cumulated;Percentage</headers>
+                    <values>36270</values>
+                </results>
+                <message>The model has been runned successully!</message>
+            </ModelResult>
+        </values>
+    </PestModel>
 </RunPestModelResponseMessage>
 ```
