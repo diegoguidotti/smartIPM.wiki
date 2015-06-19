@@ -12,7 +12,7 @@ The request should be an xml like this one
       <capabilities>
          <id>31</id>
          <description>smartipmslovenia</description>
-         <uri>http://localhost/smartIPM/api/weather-scenario-simple</uri>
+         <uri>http://www.smartipm.eu/smartIPM/api/weather-scenario-simple</uri>
          <cte_id>26</cte_id>
          <payload>
             <WeatherScenarioSimpleRequestMessage>
