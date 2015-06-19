@@ -1,7 +1,7 @@
 This paragraph shows how to call the RunModel API developed for the smartIPM project and the relative response.
 
 The API Url is:
-http://130.206.113.57/smartIPM/api/run-model/
+http://www.smartipm.eu/smartIPM/api/run-model/
 
 # RunModel
 The request should be an xml like this one
