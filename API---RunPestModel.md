@@ -11,7 +11,7 @@ The request should be an xml like this one
    <WeatherData>
       <capabilities>
          <id>31</id>
-         <description>smartipmslovenia</description>
+         <description>smartipm_wss</description>
          <uri>http://www.smartipm.eu/smartIPM/api/weather-scenario-simple</uri>
          <cte_id>26</cte_id>
          <payload>
