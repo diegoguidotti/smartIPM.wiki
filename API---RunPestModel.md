@@ -11,24 +11,24 @@ The request should be an xml like this one
    <WeatherData>
       <capabilities>
          <id>31</id>
-         <description>smartipm_wss</description>
+         <description>smartipmslovenia</description>
          <uri>http://www.smartipm.eu/smartIPM/api/weather-scenario-simple</uri>
          <cte_id>26</cte_id>
          <payload>
             <WeatherScenarioSimpleRequestMessage>
-               <latitude>43.35012</latitude>
-               <longitude>10.52148</longitude>
-               <startTime>2015-01-01T00:00:00</startTime>
-               <endTime>2015-02-28T00:00:00</endTime>
+               <latitude>43.733398628766096</latitude>
+               <longitude>10.512542724609375</longitude>
+               <startTime>2014-07-01T00:00:00</startTime>
+               <endTime>2014-12-31T00:00:00</endTime>
                <weatherVariable>0 0 0</weatherVariable>
             </WeatherScenarioSimpleRequestMessage>
          </payload>
       </capabilities>
    </WeatherData>
    <PestModel>
-      <lowerThreshold>12</lowerThreshold>
-      <upperThreshold>32</upperThreshold>
-      <requiredDayDegree>100</requiredDayDegree>
+      <lowerThreshold>10</lowerThreshold>
+      <upperThreshold>40</upperThreshold>
+      <requiredDayDegree>369</requiredDayDegree>
    </PestModel>
 </RunPestModelRequestMessage>
 ```
@@ -51,22 +51,22 @@ As response the system provide a new XML with the following format:
         </WeatherScenarioSimpleResponseMessage>
     </WeatherData>
     <PestModel>
-        <lowerThreshold>12</lowerThreshold>
-        <upperThreshold>32</upperThreshold>
-        <requiredDayDegree>100</requiredDayDegree>
+        <lowerThreshold>10</lowerThreshold>
+        <upperThreshold>40</upperThreshold>
+        <requiredDayDegree>369</requiredDayDegree>
         <values>
             <ModelResult>
                 <ok>1</ok>
-                <day_degree>0.2</day_degree>
+                <day_degree>782.9</day_degree>
                 <events>
                     <item0>
                         <label>Completed Date</label>
-                        <value/>
+                        <value>2014-08-20 00:00:00+02</value>
                     </item0>
                 </events>
                 <results>
                     <headers>Cumulated;Percentage</headers>
-                    <values>36270</values>
+                    <values>370576</values>
                 </results>
                 <message>The model has been runned successully!</message>
             </ModelResult>
